@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>FullScreen</key>
+            <true/>
+            <key>Icon</key>
+            <data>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</data>
+            <key>IgnoreManifestScope</key>
+            <true/>
+            <key>IsRemovable</key>
+            <true/>
+            <key>Label</key>
+            <string>TikTok商家版</string>
+            <key>PayloadDescription</key>
+            <string>添加 TikTok商家版 到主屏幕</string>
+            <key>PayloadDisplayName</key>
+            <string>TikTok商家版</string>
+            <key>PayloadIdentifier</key>
+            <string>com.tiktokmerchant.webclip.F27D16F5-7613-43AA-868D-5415771ED78B</string>
+            <key>PayloadType</key>
+            <string>com.apple.webClip.managed</string>
+            <key>PayloadUUID</key>
+            <string>F27D16F5-7613-43AA-868D-5415771ED78B</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>Precomposed</key>
+            <true/>
+            <key>URL</key>
+            <string>https://mesh.tikshop7.com/home</string>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>安装后将在 iPhone 桌面生成「TikTok商家版」全屏应用图标</string>
+    <key>PayloadDisplayName</key>
+    <string>TikTok商家版</string>
+    <key>PayloadIdentifier</key>
+    <string>com.tiktokmerchant.profile.6071B1D3-A3A1-48DE-BE5B-46BB966EBADA</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>6071B1D3-A3A1-48DE-BE5B-46BB966EBADA</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>

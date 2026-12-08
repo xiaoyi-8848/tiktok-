@@ -1,0 +1,43 @@
+name: TikTokMerchant
+options:
+  bundleIdPrefix: com.tiktokmerchant
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: NO
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+
+targets:
+  TikTokMerchant:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/Assets.xcassets
+    info:
+      path: Resources/Info.plist
+      properties:
+        CFBundleDisplayName: TikTok商家版
+        CFBundleName: TikTok商家版
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIRequiresFullScreen: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSCameraUsageDescription: 用于商城上传商品图片或扫码
+        NSPhotoLibraryUsageDescription: 用于商城选择并上传图片
+        NSMicrophoneUsageDescription: 用于视频或语音相关功能
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tiktokmerchant.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
